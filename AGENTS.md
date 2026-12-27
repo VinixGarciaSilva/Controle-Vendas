@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Use TanStack Start with the existing file-based router and semantic theme tokens; retain the template structure for compatible deployment.
+- Store private broker negotiations and payments in Lovable Cloud with owner-scoped RLS; authenticated server functions perform writes and database triggers enforce payment limits atomically.
+- Keep financial calculations in src/lib/finance.ts with rule tests; demo records are clearly labelled, ephemeral and never inserted into a user's account.
